@@ -1,0 +1,12 @@
+terraform {
+  required_providers {
+    aws = { source = "hashicorp/aws", version = "~> 5.80" }
+  }
+}
+
+provider "aws" { region = "ap-south-1" }
+
+provider "aws" {
+  alias  = "dr"
+  region = "ap-southeast-1"
+}
