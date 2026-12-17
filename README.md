@@ -85,3 +85,6 @@ Run `terraform destroy` when done. It permanently deletes the bucket, EFS and ba
 
 ## Not included
 The optional second CloudFront origin for the Lab 3 ALB.
+
+<img width="637" height="724" alt="Screenshot 2026-12-17 at 12 30 13 PM" src="https://github.com/user-attachments/assets/2d000715-4415-4e40-93b1-b2540d3fc4f1" />
+
